@@ -12,7 +12,7 @@
   "license": "ISC",
   "devDependencies": {
     "typescript": "^7.0.2",
-    "vite": "^8.3.5",
+    "vite": "^8.4.4",
     "vite-plugin-singlefile": "^2.3.4"
   },
   "private": true,
